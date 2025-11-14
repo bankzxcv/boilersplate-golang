@@ -1,0 +1,29 @@
+# Application Configuration Example
+# Copy this file to config.yaml and adjust the values
+
+server:
+  host: "0.0.0.0"
+  port: 8080
+
+database:
+  # Choose your database driver: mongodb, postgres, or mysql
+  driver: "mongodb"
+
+  # Database connection settings
+  host: "localhost"
+  port: 27017
+  database: "boilerplate"
+  username: "your_username"
+  password: "your_password"
+
+  # MongoDB specific (optional)
+  uri: "mongodb://localhost:27017/boilerplate"
+
+  # Connection pool settings
+  max_open_conns: 25
+  max_idle_conns: 5
+  conn_max_lifetime: 300
+
+logger:
+  level: "info"
+  development: false
