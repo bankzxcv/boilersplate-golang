@@ -1,0 +1,40 @@
+# Application Configuration
+
+server:
+  host: "0.0.0.0"
+  port: 8080
+
+database:
+  # Database driver: mongodb, postgres, or mysql
+  driver: "mongodb"
+
+  # MongoDB Configuration
+  host: "localhost"
+  port: 27017
+  database: "boilerplate"
+  username: ""
+  password: ""
+  # uri: "mongodb://localhost:27017/boilerplate"  # Optional: use URI instead of host/port
+
+  # PostgreSQL Configuration (uncomment and adjust when using postgres)
+  # host: "localhost"
+  # port: 5432
+  # database: "boilerplate"
+  # username: "postgres"
+  # password: "password"
+
+  # MySQL Configuration (uncomment and adjust when using mysql)
+  # host: "localhost"
+  # port: 3306
+  # database: "boilerplate"
+  # username: "user"
+  # password: "password"
+
+  # Connection pool settings
+  max_open_conns: 25
+  max_idle_conns: 5
+  conn_max_lifetime: 300  # seconds
+
+logger:
+  level: "info"  # debug, info, warn, error
+  development: false
